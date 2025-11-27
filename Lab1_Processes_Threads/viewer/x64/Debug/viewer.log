@@ -1,0 +1,3 @@
+﻿  viewer.cpp
+C:\Learn ZTU\системне та мережне програмування\lab1\Lab1_Processes_Threads\viewer\viewer.cpp(35,54): warning C4267: 'argument': conversion from 'size_t' to 'int', possible loss of data
+  viewer.vcxproj -> C:\Learn ZTU\системне та мережне програмування\lab1\Lab1_Processes_Threads\x64\Debug\viewer.exe
